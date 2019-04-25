@@ -8,8 +8,7 @@
 **MarioKusek** I am using Mac and in Mac I can put links in any document that support links. I am using Taskpaper application, but I also use links in word, excel, normal text (opening with atom or Visual studio code). And the work fine because URL that start with protocol thunderlink is recognizable.... Taskpaper format is textual format and just appending task at the end of file is fine. My pattern is: \t- <subject>\u2028\tFrom: <sender> on <time>\u2028\t<thunderlink>\n
 First I put tab (\t) and then minus sign, space and then subject of email. The \u2028 is UTF-8 character for line separator. After the I put tab and thunderlink and it finishes with new line \n. That way in taskpaper format I create new task at the end of file. _(text pulled from issues forum 4/2019)_
 
-**Thunderlink user**  How do you use thunderlink? _Exit this wiki page, outlining your use using the format above. _
-
+**Thunderlink user** _ How do you use thunderlink? Edit this wiki page, outlining how you use thunderlinkuse using the format above. _
 
 
 
