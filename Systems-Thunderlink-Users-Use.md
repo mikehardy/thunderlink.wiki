@@ -10,6 +10,6 @@ First I put tab (\t) and then minus sign, space and then subject of email. The \
 
 **Thunderlink user** _ How do you use thunderlink? Edit this wiki page, outlining how you use thunderlinkuse using the format above. _
 
-
+**Thun** I use the project to make ppl aware of the problem of poorly documented softs because the makers seem to have lamentably little control of the English language and just keep throwing buzzwords around for fun and profit.
 
 
